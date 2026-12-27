@@ -22,7 +22,7 @@ seu <- CreateSeuratObject(
   counts = counts,
   project = "scRNAseq_system_immunology_demo",
   min.cells = 3,
-  min.features = 200
+  min.features = 500
 )
 
 # 4. Calculate mitochondrial gene percentage

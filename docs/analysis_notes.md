@@ -31,7 +31,7 @@ data/raw/filtered_feature_bc_matrix/
 ## QC parameters
 
 - min.cells = 3
-- min.features = 200
+- min.features = 500
 - nFeature_RNA > 200
 - nFeature_RNA < 6000
 - percent.mt < 15

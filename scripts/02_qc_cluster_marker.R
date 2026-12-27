@@ -40,7 +40,7 @@ dev.off()
 # These thresholds should be adjusted according to tissue type and data quality.
 seu <- subset(
   seu,
-  subset = nFeature_RNA > 200 & nFeature_RNA < 6000 & percent.mt < 15
+  subset = nFeature_RNA > 200 & nFeature_RNA < 6000 & percent.mt < 10
 )
 
 # 4. Normalize data

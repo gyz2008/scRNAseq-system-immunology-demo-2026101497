@@ -34,7 +34,7 @@ data/raw/filtered_feature_bc_matrix/
 - min.features = 500
 - nFeature_RNA > 200
 - nFeature_RNA < 6000
-- percent.mt < 15
+- percent.mt < 10
 
 ## Dimensional reduction and clustering parameters
 
